@@ -1,0 +1,198 @@
+/* Configurações Gerais / Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121214;
+    color: #e1e1e6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Links Globais */
+a {
+    color: #9871f5;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #b08eff;
+    text-decoration: underline;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #202024;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #29292e;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #a8a8b3;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+    max-width: 100%;
+    border-radius: 50%;
+    border: 3px solid #9871f5;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+/* Menu de Navegação */
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+nav a {
+    background-color: #29292e;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #9871f5;
+    color: #ffffff;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background-color 0.2s ease;
+}
+
+.button:hover,
+.button:focus {
+    background-color: #b08eff;
+}
+
+nav a:hover {
+    background-color: #9871f5;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Layout em Duas Colunas (Main + Aside) */
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+    }
+    main {
+        flex: 3;
+    }
+    aside {
+        flex: 1;
+    }
+}
+
+@media (max-width: 767px) {
+    body {
+        padding: 15px;
+    }
+    header {
+        padding: 20px;
+    }
+    nav ul {
+        gap: 10px;
+    }
+    section, aside {
+        padding: 20px;
+    }
+}
+
+/* Seções e Blocos de Conteúdo */
+section, aside {
+    background-color: #202024;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #29292e;
+    margin-bottom: 20px;
+}
+
+h2, h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    border-left: 4px solid #9871f5;
+    padding-left: 10px;
+}
+
+/* Lista de Habilidades */
+#habilidades ul {
+    list-style-position: inside;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+/* Artigos de Projetos */
+article {
+    background-color: #29292e;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #323238;
+}
+
+article h3 {
+    border: none;
+    padding-left: 0;
+    color: #9871f5;
+}
+
+article p {
+    margin-bottom: 15px;
+    color: #c4c4cc;
+}
+
+/* Barra Lateral (Aside) */
+aside ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+aside li {
+    margin-bottom: 10px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #121214;
+    text-align: center;
+    padding: 20px;
+    color: #7c7c8a;
+    font-size: 0.9rem;
+    border-top: 1px solid #29292e;
+    margin-top: 20px;
+}
